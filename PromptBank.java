@@ -1,7 +1,7 @@
 /*
 ========================================================
   © 2025-2026 Alexa Montilla
-  Website Coding Project
+  Chatbox Project
 
   Please do not copy, steal, modify, or redistribute
   this code without permission.
