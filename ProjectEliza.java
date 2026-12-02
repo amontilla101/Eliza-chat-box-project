@@ -1,5 +1,19 @@
-// @author Alexa Montilla
-// Copyright © Alexa Montilla 2025. All rights reserved. 
+/*
+========================================================
+  © 2025-2026 Alexa Montilla
+  Website Coding Project
+
+  Please do not copy, steal, modify, or redistribute
+  this code without permission.
+
+  If you use or share any part of this code,
+  please give proper credit to Alexa Montilla
+  and keep this copyright notice.
+
+  Please do not claim this work as your own.
+  LinkedIn: www.linkedin.com/in/alexa-montilla
+========================================================
+*/
 
 // ProjectEliza - 12.15.25
 
